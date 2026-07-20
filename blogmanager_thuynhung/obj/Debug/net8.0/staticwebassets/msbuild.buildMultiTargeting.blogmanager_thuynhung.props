@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\blogmanager_thuynhung.props" />
+</Project>

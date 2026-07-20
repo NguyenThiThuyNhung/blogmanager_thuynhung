@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\blogmanager_thuynhung.props" />
+</Project>

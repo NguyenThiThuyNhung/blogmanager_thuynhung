@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "blogmanager_thuynhung/1.0.0": {
+        "runtime": {
+          "blogmanager_thuynhung.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "blogmanager_thuynhung/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
